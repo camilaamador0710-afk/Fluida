@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flujo_serie_paralelo</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+
+</head>
+<body>
+    <header>
+        <h1 class="sub1">Flujo en tuberías.</h1>
+    </header>
+
+    <br>
+
+        <!-- INTRO -->
+    <div class="seccion-ejemplos">
+        <p style="text-align: justify;">En los sistemas hidráulicos reales, es común encontrar configuraciones donde varias tuberías se conectan entre sí, ya sea de forma lineal (serie) o ramificada (paralelo). Analizar correctamente estas configuraciones permite predecir el comportamiento del flujo, calcular las pérdidas de energía y diseñar sistemas eficientes.</p>
+    </div>
+
+    <hr class="decorado">
+
+
+    <!-- DESCRIPCIÓN // se puede cambiar como está en flotación y estabilidad -->
+    <div class="descripcion">
+        <h3>Flujo en serie.</h3> 
+        <p style="text-align: justify;">Cuando hablamos de tuberías en serie, nos referimos a un arreglo en el cual dos o más tramos de tubería están conectados uno tras otro, de manera que el fluido debe pasar sucesivamente por cada sección antes de llegar a su destino. Este tipo de configuración es común en instalaciones donde se requiere transportar un fluido a través de largas distancias o donde existen diferentes materiales o diámetros de tubería en el recorrido. En este caso:</p>
+        <iframe src="introduccion/pruebadeserie.html" width="100%" height="160" style="border: none; overflow: hidden; display: block; margin: auto;"></iframe>
+        <ul>
+            <li>
+                <p>El caudal volumétrico es constante en toda la línea, ya que no hay ramificaciones ni puntos donde se extraiga o se añada fluido.</p>
+                <br>
+                <div style="text-align: center;">
+                    \( Q_1 = Q_2 = Q_3 = Q \)
+                </div>
+            </li>
+            <br>
+            <li>
+                <p>La pérdida de carga total es la suma de las pérdidas individuales que ocurren en cada tramo, incluyendo tanto las pérdidas por fricción (calculadas con la ecuación de Darcy) como las pérdidas menores (accesorios, válvulas, codos, etc.).</p>
+                <br>
+                <div style="text-align: center;">
+                    \( H_f = h_{f1} + h_{f2} + h_{f3} \)
+                </div>
+            </li>
+        </ul>
+
+        <p style="text-align: justify;">
+        Cuando las tuberías en serie tienen diferentes diámetros, para mantener el caudal constante, la velocidad del fluido cambiará en cada tramo, lo cual afecta directamente la pérdida de carga. Por eso es importante calcular cada sección de forma individual y luego sumar los resultados.
+        </p>
+    
+    </div>
+    
+    <hr class="decorado">
+
+    <div class="descripcion">
+        <h3>Flujo en paralelo.</h3> 
+        <p style="text-align: justify;">En un sistema de tuberías en paralelo, el flujo de un fluido se divide entre dos o más trayectorias distintas que luego se vuelven a unir en un punto común. Esta configuración se utiliza comúnmente para reducir la pérdida de carga total del sistema, aumentar el caudal total disponible o balancear el flujo en distintas ramas de una red.<br>
+        A diferencia del sistema en serie, en el cual el fluido sigue un único camino, en una disposición en paralelo el flujo total se reparte entre diferentes trayectos. En este tipo de configuración:
+        </p>
+
+        <iframe src="introduccion/representacionparalelo.html" width="100%" height="200" style="border: none; overflow: hidden; display: block; margin: auto;"></iframe>
+        <ul>
+        <li>
+            <p>La caída de presión (o pérdida de carga total) es la misma en todas las ramas del sistema.</p>
+            <br>
+            <div style="text-align: center;">
+            \( h_{f1} = h_{f2} = h_{fn} \)
+            </div>
+
+            <p style="text-align: justify;">Esto se debe a que todas las ramas conectan los mismos dos puntos, y por tanto el fluido debe experimentar la misma pérdida de energía entre ellos. La pérdida de carga en cada rama puede calcularse, como en el caso en serie, mediante la ecuación de Darcy.</p>
+        </li>
+        <br>
+        <li>
+            <p>El caudal total es igual a la suma de los caudales parciales que fluyen por cada rama.</p>
+            <br>
+            <div style="text-align: center;">
+            \( Q_A = Q_B = Q_1 + Q_2 \)
+            </div>
+        </li>
+        </ul>
+
+        <p style="text-align: justify;">
+        Este tipo de configuración es frecuente en sistemas de distribución de agua potable, redes de riego, circuitos de calefacción, ventilación y aire acondicionado, así como en sistemas industriales que requieren dividir el flujo entre distintas máquinas o procesos.
+        </p>
+
+
+    </div>
+    
+    
+
+    <hr class="decorado">
+
+    <!-- SECCIÓN DE EJERCICIOS DINÁMICOS -->
+    <div class="seccion-ejemplos">
+        <h3>Ejercicios dinámicos</h3> 
+        <iframe src="introduccion/serie&paralelo.html" width="100%" height="650" style="border: none; overflow: auto; display: block; margin: auto;"></iframe>
+        
+    </div>
+    <br>
+
+    <footer>
+        <p>🎓 2025 Curso de Mecánica de Fluidos</p>
+    </footer>
+</body>
+</html>

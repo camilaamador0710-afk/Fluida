@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flotacionestabilidad</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+
+
+</head>
+<body>
+    <header>
+        <h1 class="sub1">Flotación y Estabilidad</h1>
+    </header>
+
+    
+    <br>
+        <!-- INTRO -->
+    <div class="seccion-ejemplos"> 
+        <p style="text-align: justify;">Cuando un objeto se introduce en un fluido, experimenta una fuerza ascendente llamada empuje, cuya magnitud es igual al peso del volumen de fluido que el objeto desplaza. Esta interacción es explicada por el principio de Arquímedes, y a partir de ella se pueden clasificar los cuerpos según su comportamiento en el fluido.</p>
+    </div>
+
+    <hr class="decorado">
+
+    <!-- DESCRIPCIÓN - FLOTACIÓN -->
+    <div class="descripcion">
+        <div class="contenedor-bloques">
+            <div class="bloque">
+                <h3>Cuerpos sumergidos</h3>
+                <p style="text-align: justify;">Un cuerpo se considera completamente sumergido cuando todo su volumen está contenido dentro del fluido. Esto puede ocurrir por dos razones:</p>
+                <ul>
+                    <li>El cuerpo tiene mayor densidad que el fluido, por lo que se hunde.</li>
+                    <br>
+                    <li>El cuerpo tiene la misma densidad que el fluido, en cuyo caso puede permanecer suspendido en equilibrio, sin subir ni bajar.</li>
+                </ul>
+
+                <p>En estos casos, el empuje \(E\) que actúa sobre el cuerpo está dado por:</p>
+
+                <div style="text-align: center;">
+                    \( E = \rho_f g V \)
+                </div>
+
+                <div class="definition">
+                    <p>Donde:</p>
+                    <p>\( \rho_f \) : Es la densidad del fluido.</p>
+                    <p>\( g \) : Es la aceleración de la gravedad.</p>
+                    <p>\( V \) : Es el volumen total del cuerpo sumergido.</p>
+                </div>
+
+                <p style="text-align: justify;">Para que el cuerpo permanezca en equilibrio dentro del fluido, este empuje debe ser igual al peso del objeto. Si el empuje es menor que el peso, el cuerpo continúa descendiendo.</p>
+                
+                <div style="text-align: center;">
+                    \( E = W = \rho_c g V \)
+                </div>
+                <div class="definition">
+                    <p>Donde:</p>
+                    <p>\( \rho_c \) : Es la densidad del cuerpo.</p>
+                </div>
+            
+            </div>
+
+            <div class="separador-vertical"></div>
+
+            <div class="bloque">
+                <h3>Cuerpos flotantes</h3>
+                <p style="text-align: justify;">
+                    Cuando un cuerpo tiene una densidad menor que la del fluido, solo una fracción de su volumen queda sumergida. El empuje que recibe el objeto, al ser suficiente para equilibrar su peso, evita que se hunda completamente.
+                </p>
+
+                <p style="text-align: justify;">
+                    En este caso, la condición de equilibrio es:
+                </p>
+
+                <div style="text-align: center;">
+                    \( \rho_f g V_d = \rho_c g V_c \)
+                </div>
+
+                <div class="definition">
+                    <p>Donde:</p>
+                    <p>\( \rho_f \) : Es la densidad del fluido.</p>
+                    <p>\( V_d \) : Es el volumen desplazado del fluido.</p>
+                    <p>\( \rho_c \) : Es la densidad del cuerpo.</p>
+                    <p>\( V_c \) : Es el volumen del cuerpo.</p>
+                </div>
+
+                <p style="text-align: justify;">
+                    De esto se puede deducir la fracción del cuerpo sumergida:
+                </p>
+
+                <div style="text-align: center;">
+                    \( \frac{V_d}{V_c} = \frac{\rho_c}{\rho_f} \)
+                </div>
+
+                <p style="text-align: justify;">
+                    Esto significa que la proporción sumergida del objeto depende únicamente de la relación entre su densidad y la del fluido. Por ejemplo, un bloque de madera (menos denso que el agua) flota parcialmente, y solo la parte necesaria para desplazar un volumen de agua equivalente a su peso queda sumergida.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <hr class="decorado">
+
+    <!-- DESCRIPCIÓN - ESTABILIDAD -->
+    <div class="descripcion">
+        <h3>Estabilidad de un cuerpo flotante.</h3> 
+        <p style="text-align: justify;">
+            La estabilidad de un cuerpo flotante se refiere a su capacidad para recuperar su posición de equilibrio original cuando es perturbado, es decir, cuando se inclina o se desplaza ligeramente. Este concepto es fundamental en el diseño de embarcaciones, plataformas flotantes y estructuras marítimas, ya que garantiza que el objeto no se volque fácilmente ante movimientos del entorno, como olas o corrientes.
+        </p>
+
+        <p style="text-align: justify;">
+            Para entender la estabilidad, es esencial conocer dos puntos fundamentales en un cuerpo flotante:
+        </p>
+
+        <ul>
+            <li><strong>Centro de gravedad (G):</strong> Es el punto donde se considera que actúa el peso total del cuerpo. Depende de la distribución de masa del objeto.</li>
+            <br>
+            <li><strong>Centro de empuje (B):</strong> Es el punto donde se aplica la fuerza de empuje o flotación, y corresponde al centroide del volumen de fluido desplazado por el cuerpo.</li>
+        </ul>
+
+        <p style="text-align: justify;">
+            Cuando el cuerpo se encuentra en posición vertical sin perturbaciones, ambos puntos están alineados verticalmente. Sin embargo, si el cuerpo se inclina, el centro de empuje cambia de posición porque el volumen sumergido también se modifica, mientras que el centro de gravedad permanece fijo.
+        </p>
+
+        <hr class="custom-hr">
+
+        <h3>Metacentro y estabilidad</h3>
+
+        <p style="text-align: justify;">
+            Al inclinarse el cuerpo, el nuevo punto de aplicación del empuje forma un eje con el centro de gravedad. La intersección de la línea vertical que pasa por el nuevo centro de empuje con la línea de simetría original se conoce como metacentro (M).
+        </p>
+
+        <ul>
+            <li>Si el metacentro está por encima del centro de gravedad, el cuerpo tenderá a volver a su posición inicial. Esto se conoce como <strong>estabilidad positiva</strong>.</li>
+            <br>
+            <li>Si el metacentro está al mismo nivel que el centro de gravedad, el cuerpo está en <strong>equilibrio neutro</strong>.</li>
+            <br>
+            <li>Si el metacentro se encuentra por debajo del centro de gravedad, cualquier inclinación hará que el cuerpo continúe volcando. Este caso se llama <strong>inestabilidad</strong> o <strong>estabilidad negativa</strong>.</li>
+        </ul>
+
+        <hr class="custom-hr">
+
+        <h3>Altura metacéntrica</h3>
+
+        <p style="text-align: justify;">
+            La altura metacéntrica (GM) es una medida de la estabilidad de un cuerpo flotante. Se define como la distancia vertical entre el centro de gravedad (G) y el metacentro (M).
+        </p>
+
+        <div style="text-align: center; font-weight: bold;">
+            \( GM = BM - BG \)
+        </div>
+
+        <div class="definition">
+            <p>Donde:</p>
+            <p>\( BM \): Es la distancia entre el centro de empuje y el metacentro, que depende de la geometría del cuerpo y del volumen sumergido.</p>
+            <p>\( BG \): Es la distancia entre el centro de empuje y el centro de gravedad.</p>
+        </div>
+
+        <p style="text-align: justify;">
+            Si:
+        </p>
+        <ul>
+            <li>Si \( GM > 0 \): el cuerpo es estable.</li>
+            <li>Si \( GM < 0 \): el cuerpo es inestable.</li>
+            <li>Si \( GM = 0 \): el cuerpo está en equilibrio neutro.</li>
+        </ul>
+
+        <p style="text-align: justify;">
+            Ahora, \( BM \) se calcula de la siguiente manera:
+        </p>
+
+        <div style="text-align: center; font-weight: bold;">
+            \( BM = \frac{I}{V} \)
+        </div>
+
+        <div class="definition">
+            <p>Donde:</p>
+            <p>\( I \): Es el momento de inercia del área de la sección de flotación respecto a su eje horizontal.</p>
+            <p>\( V \): Volumen del fluido desplazado.</p>
+        </div>
+
+        <p style="text-align: justify;">
+            El momento de inercia \( I \) depende de la forma del cuerpo en la superficie de flotación. Por ejemplo:
+        </p>
+
+        <div style="text-align: center; font-weight: bold;">
+            \( I = \frac{b l^3}{12} \)
+        </div>
+
+        <div class="definition">
+            <p>Donde:</p>
+            <p>\( b \): Es el ancho de la superficie.</p>
+            <p>\( l \): Es el largo de la superficie.</p>
+        </div>
+
+        <p style="text-align: justify;">
+            Ahora la distancia \( BG \) se calcula como:
+        </p>
+
+        <div style="text-align: center; font-weight: bold;">
+            \( BG = OG - OB \)
+        </div>
+
+        <div class="definition">
+            <p>Donde:</p>
+            <p>\( OG \): Es la distancia desde el fondo del cuerpo hasta su centro de gravedad.</p>
+            <p>\( OB \): Distancia desde el fondo del cuerpo hasta su centro de flotación (centroide del volumen de fluido desplazado).</p>
+        </div>
+        
+
+        
+    </div>
+
+    <hr class="decorado">
+
+
+    <!-- EJERCICIOS DINÁMICOS -->
+    <div class="seccion-ejemplos">
+        <iframe src="introduccion/Flotacion&estabilidad.html" width="100%" height="520" style="border: none; overflow: hidden; display: block; margin: auto;"></iframe>
+    </div>
+
+    <footer>
+        <p>🎓 2026 Curso de Mecánica de Fluidos</p>
+    </footer>
+    
+</body>
+</html>

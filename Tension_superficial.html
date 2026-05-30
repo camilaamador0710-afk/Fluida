@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tension_superficial</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+    <style>
+    body {
+      font-family: 'Cambria Math', serif;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    h1 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 25px;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background-color: #20b2aa; /* Aquamarina verdoso */
+      color: white;
+      font-size: 1rem;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #008b8b; /* Aquamarina oscuro */
+    }
+    .resultado {
+      margin-top: 25px;
+      padding: 20px;
+      background: #e0ffff; /* Fondo aquamarina claro */
+      border-left: 6px solid #20b2aa; /* Borde aquamarina verdoso */
+      border-radius: 15px;
+    }
+  </style>
+
+</head>
+<body>
+    <header>
+        <h1 class="sub1">Presión</h1>
+    </header>
+
+    <div class="descripcion">
+        <h3>Descripción</h3> 
+        <p style="text-align: justify">La presión es la fuerza ejercida de forma perpendicular sobre una superficie por unidad de área. En los fluidos (líquidos o gases), esta fuerza se genera debido al movimiento y peso de las partículas del propio fluido. Se expresa comúnmente en pascales (Pa). </p>
+
+        <div style="text-align: center;"> \(P = \frac{F}{A}\)
+        </div>
+
+        <div class="definition">
+            <p>Donde:</p>
+            <p>F: Fuerza ejercida.</p>
+            <p>A: Área sobre la que se aplica la fuerza.</p>
+        </div>
+
+        <p style="text-align: justify;"> La presión en un punto dentro de un fluido puede medirse utilizando diferentes instrumentos, dependiendo del tipo de presión que se desee conocer. El barómetro se emplea para medir la presión atmosférica, mientras que el manómetro permite determinar la presión relativa, es decir, la diferencia entre la presión del sistema y la atmosférica. Por otro lado, el piezómetro se utiliza en líquidos y consiste en un tubo vertical que indica la presión en función de la altura que alcanza el fluido. Finalmente, los transductores de presión convierten la presión en señales eléctricas, lo cual resulta útil en sistemas modernos que requieren mediciones. </p>
+    </div>
+    
+    <hr class="decorado">
+
+    <div class="descripcion">
+        <h3>Tipos de presión.</h3> 
+
+        <h5>a) Presión atmosférica.</h5>
+        <p style="text-align: justify;">Es la fuerza que ejerce el aire sobre la superficie de la Tierra debido al peso de la columna de aire que se encuentra por encima de cualquier punto. Esta presión tiene un valor estándar de 101325 pascales (Pa) a nivel del mar.</p>
+
+        <hr class="custom-hr">
+
+        <h5>b) Presión absoluta.</h5>
+        <p style="text-align: justify;">Es la medida total de presión que actúa en un punto, considerando como referencia el vacío absoluto.</p>
+        
+        <div style="text-align: center;"> \(P_{\text{absoluta}} = P_{\text{atm}} - P_{\text{man}}\)
+        </div>
+ 
+        <hr class="custom-hr">
+
+        <h5>c) Presión manométrica.</h5>
+        <p style="text-align: justify;">Es la presión medida en un sistema en comparación con la presión atmosférica local.</p>
+        
+        <div style="text-align: center;"> \(P_{\text{man}} = P_{\text{abs}} - P_{\text{atm}}\)
+        </div>
+
+        <hr class="custom-hr">
+
+        <h5>d) Presión de vacío.</h5>
+        <p style="text-align: justify;">Se presenta cuando la presión dentro de un sistema es menor que la presión atmosférica.</p>
+
+        <div style="text-align: center;"> \(P_{\text{vacio}} = P_{\text{atm}} - P_{\text{abs}}\)
+        </div>
+
+        <hr class="custom-hr">
+
+        <h5>e) Presión hidrostática </h5>
+        <p style="text-align: justify;"> Es la presión que ejerce un fluido en reposo debido al peso de sus propias partículas. Depende directamente de la profundidad.</p>
+        
+        <div style="text-align: center;"> \(P = \rho g h\)
+        </div>
+
+        <div class="definition">
+            <p>Donde:</p>
+            <p>\(\rho\): Densidad del fluido (kg/m³).</p>
+            <p>\(g\): Aceleración debida a la gravedad (9.81 m/s²).</p>
+            <p>\(h\): Profundidad del fluido (m).</p>
+        </div>
+    </div>
+
+    <hr class="decorado">
+
+    <div class="seccion-ejemplos">
+        <h3>Ejemplo.</h3> 
+        <p style="text-align: justify;"> Cálculo de presión a 40 metros de profundidad con una GE de 1.05 y presión atmosférica de 101 kPa. </p>
+        
+        <div style="text-align: center;"> \( P = 101 \times 10^3 \, \text{Pa} + (1050 \, \frac{\text{kg}}{\text{m}^3})(9.81 \, \frac{\text{m}}{\text{s}^2})(40 \, \text{m}) = 513020 \, \text{Pa} \)
+        </div>
+        <p style="text-align: justify;">La presión resultante es de \( 513.02 \, \text{kPa} \).</p>
+    </div>
+
+   <hr class="decorado"> 
+
+    <div class="seccion-ejemplos">
+        <h3>Ejercicios dinámicos</h3> 
+        <div class="container">
+            <h1>Ejercicio de Manómetro</h1>
+            
+            <label for="profundidad">Profundidad (m):</label>
+            <input type="number" id="profundidad" step="any">
+
+            <label for="densidad">Densidad del fluido (kg/m³):</label>
+            <input type="number" id="densidad" step="any">
+
+            <button onclick="calcularPresion()">Calcular Presión</button>
+
+            <div class="resultado" id="resultado"></div>
+        </div>
+
+        <script>
+            function calcularPresion() {
+              const h = parseFloat(document.getElementById("profundidad").value);
+              const rho = parseFloat(document.getElementById("densidad").value);
+              const g = 9.81;
+
+              if (isNaN(h) || isNaN(rho)) {
+                document.getElementById("resultado").innerHTML = "⚠️ Por favor, ingresa valores válidos.";
+                return;
+              }
+
+              const presionPa = rho * g * h;
+              const presionAtm = presionPa / 101325;
+              const presionBar = presionPa / 100000;
+              const presionPsi = presionPa / 6894.76;
+
+              const formatear = (valor) => {
+                return (Math.abs(valor) < 0.001 || Math.abs(valor) > 1e5)
+                  ? `${valor.toExponential(3).replace(/e\+?(-?\d+)/, (match, p1) => ` × 10<sup>${p1}</sup>`)}`
+                  : Number.isInteger(valor) ? valor : parseFloat(valor.toFixed(4));
+              };
+
+              document.getElementById("resultado").innerHTML = `
+                <strong>Presión manométrica:</strong><br>
+                ${formatear(presionPa)} Pa<br>
+                ${formatear(presionAtm)} atm<br>
+                ${formatear(presionBar)} bar<br>
+                ${formatear(presionPsi)} psi
+              `;
+            }
+        </script>
+    </div>
+    <br>
+
+    <footer>
+        <p>🎓 2026 Curso de Mecánica de Fluidos</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisis_dimensional</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+
+</head>
+<body>
+    <header>
+        <h1 class="sub1">Análisis Dimensional</h1>
+    </header>
+
+    <!-- DESCRIPCION-->
+    <div class="descripcion">
+        <h3>Descripción</h3> 
+        <p style="text-align: justify;">El análisis dimensional es una herramienta fundamental en la ingeniería y en especial en la mecánica de fluidos, ya que permite comprender la relación entre variables físicas sin necesidad de conocer todas las ecuaciones del sistema. A través del uso de dimensiones básicas como longitud (L), masa (M) y tiempo (T), es posible verificar la consistencia de ecuaciones, simplificar problemas complejos y diseñar modelos a escala.<br>
+            Una de sus aplicaciones más potentes es la formación de grupos adimensionales que permiten comparar situaciones físicas diferentes y predecir comportamientos sin necesidad de realizar pruebas experimentales costosas. Esto es especialmente útil en ensayos con túneles de viento, simulaciones hidráulicas y estudios de transferencia de calor o energía.<br>
+            Si se desea verificar la validez de la ecuación de Bernoulli, esto se puede hacer mediante análisis dimensional. Se sabe que la ecuación es:
+        </p>
+
+        <div style="text-align: center;"> <!--FORMULA-->
+           \( \frac{1}{2} v^2 + \frac{p}{\rho} + gz \)
+        </div>
+
+        <p>Para ello, analizamos las dimensiones de cada término:</p>
+
+        <div style="text-align: center;"> <!-- FORMULA 1 -->
+            \( \frac{p}{\rho} = \frac{ML^{-1} T^{-2}}{ML^{-3}} = L^2 T^{-2} \)
+        </div>
+        <br>
+
+        <div style="text-align: center;"> <!-- FORMULA 2 -->
+            \( \frac{v^2}{2} = L^2 T^{-2} \)
+        </div>
+        <br>
+
+        <div style="text-align: center;"> <!-- FORMULA 3 -->
+            \( gz = (L T^{-2}) \times L = L^2 T^{-2} \)
+        </div>
+
+        <p style="text-align: justify;">
+            Como todos los términos tienen dimensiones de energía por unidad de masa o \( [L^2 T^{-2}] \), la ecuación es coherente desde el punto de vista dimensional.
+        </p>
+
+
+
+    </div>
+    
+    <hr class="decorado">
+    
+    
+    <!-- SECCION DE EJERCIOS DINAMICOS -->
+    <div class="seccion-ejemplos">
+        <h3>Ejercicios dinámicos</h3> 
+        <iframe  src="introduccion/AnalisisDimensional.html" width="100%" height="500" style="border: none; overflow: hidden; display: block; margin: auto;"></iframe>
+    </div>
+    <br>
+
+    <footer>
+        <p>🎓 2025 Curso de Mecánica de Fluidos</p>
+    </footer>
+    
+
+</body>
+</html>

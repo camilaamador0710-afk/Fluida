@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viscosidad</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+
+    <style>
+    body {
+      font-family: 'Cambria Math', serif;
+      
+    }
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    h1 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 20px;
+    }
+    label {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      box-sizing: border-box;
+      font-size: 1rem;
+    }
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background-color: #0077b6;
+      color: white;
+      font-size: 1rem;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .resultado {
+      margin-top: 30px;
+      padding: 20px;
+      background: #e6f7ff;
+      border-left: 6px solid #0077b6;
+      border-radius: 15px;
+      line-height: 1.7;
+    }
+    .formula {
+      font-family: 'Courier New', monospace;
+      background: #f4f4f4;
+      padding: 6px 10px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+  </style>
+
+</head>
+<body>
+    <header>
+        <h1 class="sub1">Viscosidad</h1>
+    </header>
+
+    <!-- DESCRIPCIÓN -->
+    <div class="descripcion">
+        <h3>Descripción</h3> 
+        <p style="text-align: justify" >La viscosidad es una propiedad física que mide la resistencia de un fluido a fluir. Se debe a la fricción interna entre las moléculas del fluido. Cuanto más viscoso es un fluido, más difícil es que fluya. Por ejemplo, la miel fluye mucho más lento que el agua debido a su alta viscosidad. Su unidad en el SI son Pascal-segundo (Pa·s). <br>
+La viscosidad se comporta de manera diferente en líquidos y gases cuando varía la temperatura. En los líquidos, al aumentar la temperatura, la viscosidad disminuye porque la agitación térmica debilita las fuerzas de cohesión entre las moléculas, facilitando su movimiento. En cambio, en los gases, un incremento de temperatura acelera el movimiento de las moléculas, lo que incrementa tanto la frecuencia como la intensidad de las colisiones, generando una mayor oposición al flujo y, por consiguiente, un aumento en la viscosidad.
+</p>
+
+    </div>
+
+      <hr class="decorado">
+
+      <!-- DESCRIPCIÓN -->
+      <div class="descripcion">
+        <h3>Tipos de viscosidad.</h3> 
+
+        <h5> a) Viscosidad Dinámica (μ) </h5>
+        <p> Mide la resistencia del fluido al aplicar una fuerza tangencial. <br> Fórmula: </p>
+
+        <div style="text-align: center;"> <!--FORMULA-->
+           \( \mu = \frac{\tau}{\gamma} \)
+        </div>
+
+        <div class="definition">
+          <p>Donde:</p>
+          <p>\(\tau\) = Esfuerzo cortante (N/m²).</p>
+          <p>\(\gamma\) = Gradiente de velocidad (velocidad de deformación).</p>
+        </div>
+
+        <hr class="custom-hr">
+
+        <h5> b) Viscosidad Cinemática (<in>v</in>) </h5>
+        <p style="text-align: justify"> Mide la resistencia al flujo considerando la densidad del fluido. Se define como la relación entre la viscosidad dinámica y la densidad.. <br> Fórmula: </p>
+        
+        <div style="text-align: center;"> <!--FORMULA-->
+           \( v = \frac{\mu}{\rho} \)
+        </div>     
+
+        <div class="definition">
+
+          <p>\(\mu\) = viscosidad dinámica (Pa·s)</p>
+          <p>\(v\) = viscosidad cinemática (m²/s)</p>
+          <p>\(\rho\) = densidad del fluido (kg/m³)</p>
+        </div>
+
+        <hr class="custom-hr">
+
+        <h5> c) Viscosidad relativa (\(\mu_{\text{relativa}}\)) </h5>
+        <p style="text-align: justify">La viscosidad relativa es una magnitud sin unidades que permite comparar la viscosidad de un fluido con la de otro tomado como estándar, usualmente el agua a 20 °C. Esta se puede determinar utilizando la siguiente relación: </p>
+        
+        <div style="text-align: center;"> <!--FORMULA-->
+           \(\mu_{\text{relativa}} = \frac{\mu_{\text{fluido}}}{\mu_{\text{referencia}}}\)
+        </div> 
+
+
+
+          
+      </div>
+
+      <hr class="decorado">
+
+    <!-- DESCRIPCIÓN -->
+    <div class="descripcion">
+        <div class="contenedor-bloques">
+            <div class="bloque">
+                <h3>Fluidos Newtonianos</h3>
+                <p style="text-align: justify">Su viscosidad permanece constante, sin importar la cantidad de esfuerzo o la velocidad de deformación. Ejemplos: agua, aire, aceite ligero, alcohol. Se comportan de forma lineal: al aumentar el esfuerzo, aumenta proporcionalmente la deformación.</p>
+            </div>
+
+            <div class="separador-vertical"></div>
+
+            <div class="bloque">
+                <h3>Fluidos No Newtonianos</h3>
+                <p style="text-align: justify">Su viscosidad cambia dependiendo del esfuerzo aplicado o la velocidad del flujo. Ejemplos: miel, salsa de tomate, pasta de dientes, sangre, pintura.</p>
+            </div>
+        </div>
+    </div>
+
+    <hr class="decorado">
+    
+
+
+    <!-- SECCIÓN DE EJERCICIOS DINÁMICOS -->
+    <div class="seccion-ejemplos">
+        <h3>Ejercicio dinámico</h3> 
+        <div class="container">
+  <h1>Calculadora de Viscosidad</h1>
+
+  <p><strong>Enunciado:</strong></p>
+  <p>Se va a medir la viscosidad de un fluido con un viscosímetro construido con dos cilindros concéntricos de longitud conocida. El diámetro interior del cilindro exterior y la brecha entre los dos cilindros también son conocidos. Se hace girar el cilindro interior a una velocidad de rotación especificada y se mide el par de torsión. Con estos datos, se debe calcular la viscosidad del fluido.</p>
+  
+  <label>Torque (T):</label>
+  <input type="number" id="torque" step="any" placeholder="Ej. 1.2">
+  <select id="torque_unit">
+    <option value="lbft">lb·pie</option>
+    <option value="Nm">N·m</option>
+  </select>
+
+  <label>Brecha entre cilindros (l):</label>
+  <input type="number" id="gap" step="any" placeholder="Ej. 0.05">
+  <select id="gap_unit">
+    <option value="ft">pies</option>
+    <option value="in">pulgadas</option>
+    <option value="m">metros</option>
+  </select>
+
+  <label>Longitud del cilindro (L):</label>
+  <input type="number" id="length" step="any" placeholder="Ej. 3">
+  <select id="length_unit">
+    <option value="ft">pies</option>
+    <option value="in">pulgadas</option>
+    <option value="m">metros</option>
+  </select>
+
+  <label>Velocidad de rotación (rpm):</label>
+  <input type="number" id="rpm" step="any" placeholder="Ej. 250">
+
+  <label>Diámetro del cilindro exterior (d):</label>
+  <input type="number" id="diameter" step="any" placeholder="Ej. 6.00">
+  <select id="diameter_unit">
+    <option value="ft">pies</option>
+    <option value="in">pulgadas</option>
+    <option value="m">metros</option>
+  </select>
+
+  <button onclick="calcularViscosidad()">Calcular Viscosidad</button>
+
+  <div id="resultado" class="resultado"></div>
+</div>
+
+<script>
+function redondear(num, decimales = 4) {
+  return parseFloat(num.toFixed(decimales));
+}
+
+function convertirUnidad(valor, unidad) {
+  switch (unidad) {
+    case "in": return valor / 39.37;
+    case "ft": return valor / 3.281;
+    case "m": return valor;
+  }
+}
+
+function convertirTorque(torque, unidad) {
+  return unidad === "lbft" ? torque * 1.35582 : torque;
+}
+
+function calcularViscosidad() {
+  const T_input = parseFloat(document.getElementById("torque").value);
+  const l_input = parseFloat(document.getElementById("gap").value);
+  const L_input = parseFloat(document.getElementById("length").value);
+  const rpm = parseFloat(document.getElementById("rpm").value);
+  const d_input = parseFloat(document.getElementById("diameter").value);
+
+  const unidad_T = document.getElementById("torque_unit").value;
+  const unidad_l = document.getElementById("gap_unit").value;
+  const unidad_L = document.getElementById("length_unit").value;
+  const unidad_d = document.getElementById("diameter_unit").value;
+
+  if ([T_input, l_input, L_input, d_input, rpm].some(isNaN)) {
+    document.getElementById("resultado").innerText = "⚠️ Por favor completa todos los campos correctamente.";
+    return;
+  }
+
+  // Conversión de unidades
+  const T_SI = convertirTorque(T_input, unidad_T);
+  const l_SI = convertirUnidad(l_input, unidad_l);
+  const L_SI = convertirUnidad(L_input, unidad_L);
+  const d_SI = convertirUnidad(d_input, unidad_d);
+
+  // Calcular radio interior: r = (d / 2) - l
+  const r_SI = (d_SI / 2) - l_SI;
+
+  // Velocidad angular
+  const w = 2 * Math.PI * (rpm / 60);
+
+  // Viscosidad en sistema internacional
+  const mu_SI = (T_SI * l_SI) / (2 * Math.PI * L_SI * w * Math.pow(r_SI, 3));
+
+  // Conversión al sistema inglés
+  const T_lbft = unidad_T === "lbft" ? T_input : T_input / 1.35582;
+  const l_ft = unidad_l === "ft" ? l_input : (unidad_l === "in" ? l_input / 12 : l_input * 3.281);
+  const L_ft = unidad_L === "ft" ? L_input : (unidad_L === "in" ? L_input / 12 : L_input * 3.281);
+  const d_ft = unidad_d === "ft" ? d_input : (unidad_d === "in" ? d_input / 12 : d_input * 3.281);
+  const r_ft = (d_ft / 2) - l_ft;
+
+  const mu_ingles = (T_lbft * l_ft) / (2 * Math.PI * L_ft * w * Math.pow(r_ft, 3));
+
+  const resultadoHTML = `
+    <h3>Resultado:</h3>
+    <strong>Viscosidad:</strong><br>
+    - ${mu_SI.toFixed(6)} Pa·s (Sistema Internacional)<br>
+    - ${mu_ingles.toFixed(6)} lb·s/pie² (Sistema Inglés)<br><br>
+
+    <h3>Procedimiento:</h3>
+    <ol>
+      <li>Convertimos todas las unidades al sistema deseado (metros o pies).</li>
+      <li>Calculamos el radio interior: r = (d / 2) - l = (${redondear(d_SI)} / 2) - ${redondear(l_SI)} = <strong>${redondear(r_SI)} m</strong></li>
+      <li>Velocidad angular: ω = ${rpm} rpm × 2π × (1 / 60) = <strong>${redondear(w)} rad/s</strong></li>
+      <li>Fórmula utilizada:<br>
+        <div style="display: inline-block; text-align: center; font-weight: bold; margin: 10px 0;">
+          <div style="border-bottom: 2px solid #000; padding: 2px 10px;">
+            (T × l)
+          </div>
+          <div style="padding: 2px 10px;">
+            2π × L × ω × r³
+          </div>
+        </div>
+      </li>
+      <li><u>En SI:</u><br>
+        <div style="display: inline-block; text-align: center; font-weight: bold; margin: 10px 0;">
+          <div style="border-bottom: 2px solid #000; padding: 2px 10px;">
+            (${redondear(T_SI)} × ${redondear(l_SI)})
+          </div>
+          <div style="padding: 2px 10px;">
+            2π × ${redondear(L_SI)} × ${redondear(w)} × (${redondear(r_SI)}³)
+          </div>
+        </div>
+      </li>
+      <li><u>En inglés:</u><br>
+        <div style="display: inline-block; text-align: center; font-weight: bold; margin: 10px 0;">
+          <div style="border-bottom: 2px solid #000; padding: 2px 10px;">
+            (${redondear(T_lbft)} × ${redondear(l_ft)})
+          </div>
+          <div style="padding: 2px 10px;">
+            2π × ${redondear(L_ft)} × ${redondear(w)} × (${redondear(r_ft)}³)
+          </div>
+        </div>
+      </li>
+    </ol>
+  `;
+
+  document.getElementById("resultado").innerHTML = resultadoHTML;
+}
+  </script>
+    </div>
+    <br>
+
+    <footer>
+        <p>🎓 2026 Curso de Mecánica de Fluidos</p>
+    </footer>  
+</body>
+</html>

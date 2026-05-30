@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sistemas_de_unidades</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+    <style>
+    body {
+      font-family: 'Cambria Math', serif;
+    }
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    h1 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 20px;
+    }
+    label {
+      margin-top: 15px;
+      font-weight: bold;
+      display: block;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      box-sizing: border-box;
+      font-size: 1rem;
+    }
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background-color: #20b2aa; /* Aquamarina verdoso */
+      color: white;
+      font-size: 1rem;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #008b8b; /* Aquamarina oscuro */
+    }
+    .resultado {
+      margin-top: 30px;
+      padding: 20px;
+      background: #e0ffff; /* Fondo aquamarina claro */
+      border-left: 6px solid #20b2aa; /* Borde aquamarina verdoso */
+      border-radius: 15px;
+      line-height: 1.7;
+    }
+    .formula {
+      font-family: 'Cambria Math', serif;
+      background: #f4f4f4;
+      padding: 6px 10px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+  </style>
+
+</head>
+<body>
+    <header>
+        <h1 class="sub1">Introducción</h1>
+    </header>
+
+    <div class="contenedor-cortes">
+        <div class="corte">
+            <h3>Densidad</h3>
+            <p style="text-align: justify;">La densidad es una propiedad física que describe cuánta masa contiene un volumen determinado de una sustancia. Se expresa como la relación entre la masa y el volumen y sus unidades en el SI son kilogramos por metro cúbico (kg/m³). <br> Su fórmula es:</p>
+            
+            <div style="text-align: center;"> \( \rho = \frac{m}{V} \)
+            </div>
+
+        </div>
+
+        <div class="corte">
+            <h3>Esfuerzo cortante</h3>
+            <p style="text-align: justify;">El esfuerzo cortante representa la fuerza requerida para que una unidad de área de un material se desplace respecto a otra. Este tipo de esfuerzo surge internamente en un fluido durante su movimiento. Matemáticamente, se describe así:</p>
+            
+            <div style="text-align: center;"> \( \tau = \mu \frac{\partial u}{\partial y} \)
+            </div>
+        </div>
+       
+        <div class="corte">
+            <h3>Gravedad específica</h3>
+            <p style="text-align: justify;">La gravedad específica, también conocida como densidad relativa, se usa para describir la densidad de una sustancia comparada con la densidad del agua. Para calcular la gravedad específica, divida la densidad de la muestra por la densidad del agua.</p>
+            
+            <div style="text-align: center;"> \( GE = \frac{\rho_{\text{s}}}{\rho_{\text{a}}} \)
+            </div>
+
+        </div>
+
+        <div class="corte">
+            <h3>Peso específico</h3>
+            <p style="text-align: justify;">El peso específico es el peso de una sustancia por unidad de volumen. Está relacionado con la densidad mediante la gravedad terrestre y sus unidades en SI son newton por metro cúbico (N/m³).</p>
+            
+            <div style="text-align: center;"> \( \gamma = \rho \cdot g \)
+            </div>
+
+        </div>
+
+        <div class="corte">
+            <h3>Volumen específico</h3>
+            <p style="text-align: justify;">El volumen específico es el volumen que ocupa una unidad de masa de una sustancia y sus unidades sonmetro cubico por kilogramo (m³/kg).</p>
+            
+            <div style="text-align: center;"> \( V_{\text{específico}} = \frac{1}{\rho} \)
+            </div>
+        
+        </div>
+
+        <div class="corte">
+            <h3>Coeficiente de compresibilidad</h3>
+            <p style="text-align: justify;">
+                El coeficiente de compresibilidad es una propiedad física que describe qué tan susceptible es un fluido a experimentar cambios en su volumen cuando se le aplica una variación de presión. En otras palabras, mide cuánto se comprime un fluido bajo el efecto de una presión externa.
+                Este coeficiente se denota con la letra \( \beta \) (beta) y se define como:
+            </p>
+            <div style="text-align: center;"> \( \beta = -\frac{1}{V} \frac{dV}{dP} \)
+            </div>
+        </div>
+
+    </div>
+
+    <hr class="decorado">
+
+
+        <div class="descripcion">
+        <h3>Tensión superficial</h3> 
+        <p style="text-align: justify;">La tensión superficial es una propiedad característica de los líquidos que se manifiesta en su superficie. Surge debido a las fuerzas de cohesión entre las moléculas del líquido: aquellas que se encuentran en el interior del fluido están rodeadas por otras moléculas en todas direcciones, pero las que están en la superficie experimentan una fuerza neta hacia el interior. Esto crea una especie de “película” elástica en la superficie del líquido que tiende a minimizar el área superficial. <br> Este fenómeno explica por qué algunas sustancias, como el agua, pueden formar gotas esféricas, por qué ciertos insectos pueden caminar sobre el agua o por qué un objeto liviano, aunque más denso que el agua, puede flotar si se coloca con cuidado. La tensión superficial se puede calcular mediante: </p>
+
+        <div style="text-align: center;"> \(\sigma = \frac{F}{L}\)
+        </div>
+
+        <div class="definition">
+          <p>Donde:</p>
+          <p>F: Es la Fuerza ejercida.</p>
+          <p>L: La longitud.</p>
+        </div>
+
+    </div>
+    
+    <hr class="decorado">
+
+    <div class="seccion-ejemplos">
+        <h3>Sistemas de unidades</h3> 
+        <p style="text-align: justify;">Un sistema de unidades es un conjunto organizado de unidades de medida que permite expresar y cuantificar las diferentes magnitudes físicas de manera consistente y estandarizada. Estas unidades están relacionadas entre sí según reglas definidas, facilitando la comparación y el intercambio de información científica y técnica. Cada sistema de unidades tiene una base o conjunto de unidades fundamentales, a partir de las cuales se derivan otras unidades para medir diversas propiedades físicas.</p>
+        <p>A continuación, se presenta un conversor de unidades diseñado para facilitar la transformación entre diferentes sistemas de medida.</p>
+
+         <iframe src="introduccion/CalculadorUnidades.html" width="100%" height="650" style="border: none; overflow: hidden; display: block; margin: auto;"></iframe>
+        
+    </div>
+
+    <hr class="decorado">
+
+    
+    <div class="seccion-ejemplos">
+        <h3>Ejercicio dinámico</h3> 
+        
+          <div class="container">
+            <h1 style="color: #003366;">Calculadora de Propiedades</h1>
+
+            <label for="opcion">¿Qué desea calcular?</label>
+            <select id="opcion" onchange="mostrarCampos()">
+            <option value="">Seleccione una opción</option>
+            <option value="densidad">Densidad</option>
+            <option value="peso">Peso específico</option>
+            <option value="compresibilidad">Coeficiente de compresibilidad</option>
+            </select>
+
+            <div id="camposEntrada"></div>
+            <button onclick="calcular()">Calcular</button>
+            <div id="resultado" class="resultado"></div>
+        </div>
+
+        <script>
+            function mostrarCampos() {
+            const opcion = document.getElementById("opcion").value;
+            const campos = document.getElementById("camposEntrada");
+            campos.innerHTML = "";
+            document.getElementById("resultado").innerHTML = "";
+
+            if (opcion === "densidad") {
+                campos.innerHTML = `
+                <label>Masa (kg):</label>
+                <input type="number" id="masa">
+                <label>Volumen (m³):</label>
+                <input type="number" id="volumen">
+                `;
+            } else if (opcion === "peso") {
+                campos.innerHTML = `
+                <label>Densidad (kg/m³):</label>
+                <input type="number" id="densidad">
+                `;
+            } else if (opcion === "compresibilidad") {
+                campos.innerHTML = `
+                <label>Cambio de volumen ΔV (m³):</label>
+                <input type="number" id="deltaV">
+                <label>Volumen inicial V (m³):</label>
+                <input type="number" id="V">
+                <label>Cambio de presión ΔP (Pa):</label>
+                <input type="number" id="deltaP">
+                `;
+            }
+            }
+
+            function formatearNumero(valor) {
+            if (Math.abs(valor) < 0.001 || Math.abs(valor) > 10000) {
+                const exp = valor.toExponential(3);
+                const [coef, exponente] = exp.split("e");
+                return `${parseFloat(coef)} × 10<sup>${parseInt(exponente)}</sup>`;
+            } else {
+                return valor.toFixed(5).replace(/\.?0+$/, "");
+            }
+            }
+
+            function calcular() {
+            const opcion = document.getElementById("opcion").value;
+            let resultado = "";
+
+            if (opcion === "densidad") {
+                const masa = parseFloat(document.getElementById("masa").value);
+                const volumen = parseFloat(document.getElementById("volumen").value);
+                if (volumen === 0 || isNaN(masa) || isNaN(volumen)) {
+                resultado = "Por favor ingrese valores válidos (el volumen no puede ser cero).";
+                } else {
+                const densidad = masa / volumen;
+                resultado = `Densidad: ${formatearNumero(densidad)} kg/m³`;
+                }
+            } else if (opcion === "peso") {
+                const densidad = parseFloat(document.getElementById("densidad").value);
+                const g = 9.81;
+                if (isNaN(densidad)) {
+                resultado = "Ingrese un valor válido para la densidad.";
+                } else {
+                const peso = densidad * g;
+                resultado = `Peso específico: ${formatearNumero(peso)} N/m³`;
+                }
+            } else if (opcion === "compresibilidad") {
+                const deltaV = parseFloat(document.getElementById("deltaV").value);
+                const V = parseFloat(document.getElementById("V").value);
+                const deltaP = parseFloat(document.getElementById("deltaP").value);
+                if (deltaP === 0 || isNaN(deltaV) || isNaN(V) || isNaN(deltaP)) {
+                resultado = "Ingrese valores válidos (ΔP no puede ser cero).";
+                } else {
+                const beta = -(deltaV / V) / deltaP;
+                resultado = `Coef. de compresibilidad: ${formatearNumero(beta)} Pa<sup>-1</sup>`;
+                }
+            } else {
+                resultado = "Seleccione una opción válida.";
+            }
+
+            document.getElementById("resultado").innerHTML = resultado;
+            }
+        </script>
+    </div>
+    <br>
+
+    <footer>
+        <p>🎓 2026 Curso de Mecánica de Fluidos</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Continuidad-y-Bernoulli</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+    <style>
+    body {
+      font-family: 'Cambria Math', serif;
+    }
+    .container {
+      max-width: 750px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #003366;
+    }
+    label {
+      font-weight: bold;
+      margin-top: 15px;
+      display: block;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 25px;
+      background-color: #20b2aa; /* Aquamarina verdoso */
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #008b8b; /* Aquamarina oscuro */
+    }
+    .resultado {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #e0ffff; /* Fondo aquamarina claro */
+      border-left: 6px solid #20b2aa; /* Borde aquamarina verdoso */
+      border-radius: 15px;
+    }
+    .imagen-ejercicio {
+      max-width: 50%;
+      height: auto;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+  </style>
+
+</head>
+
+<body>
+    <header>
+        <h1 class="sub1">Ecuación de continuidad, Bernoulli y Torricelli.</h1>
+    </header>
+
+    <br>
+
+    <div class="seccion-ejemplos">
+        <p style="text-align: justify;">Antes de abordar los principios de la ecuación de continuidad y el teorema de Bernoulli, es fundamental comprender dos enfoques clave para describir el movimiento de los fluidos: el enfoque lagrangiano y el enfoque euleriano.</p>
+    </div>
+    
+    <hr class="decorado">
+    
+    <div class="descripcion">
+        <h3>Enfoque Lagrangiano.</h3> 
+        <p style="text-align: justify;">Consiste en seguir individualmente a cada partícula del fluido a medida que se desplaza. Se centra en cómo cambian las propiedades físicas de una partícula determinada a lo largo de su trayectoria.</p>
+        
+        <div style="text-align: center;"> 
+            \( \vec{r}(t) = x(t)\,\hat{\imath} + y(t)\,\hat{\jmath} + z(t)\,\hat{k} \)
+        </div> 
+    </div>
+
+    <hr class="decorado">
+
+    <div class="descripcion">
+        <h3>Enfoque Euleriano.</h3> 
+        <p style="text-align: justify;">Se basa en observar lo que ocurre en puntos fijos del espacio mientras el fluido fluye a través de ellos. Analiza variables de campo que dependen de la posición y el tiempo.</p>
+        
+        <div style="text-align: center;"> 
+            \( \vec{V}(x, y, z, t) = u\hat{i} + v\hat{j} + w\hat{k} \)
+        </div> 
+    </div>
+
+    <hr class="decorado">
+
+    <div class="seccion-ejemplos">
+        <h3>Patrones de flujo.</h3>
+        <p style="text-align: justify;">Clasificación de comportamientos según sus características dinámicas:</p>
+        <ul>
+            <li><strong>Estacionario vs. No estacionario:</strong> Dependencia temporal de las propiedades.</li>
+            <li><strong>Laminar vs. Turbulento:</strong> Orden del movimiento de las capas.</li>
+            <li><strong>Compresible vs. Incompresible:</strong> Variación de la densidad.</li>
+        </ul>
+    </div>
+
+    <hr class="decorado">
+
+    <div class="descripcion">
+        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3>Ecuación de continuidad.</h3>
+                <p style="text-align: justify;">Basada en la conservación de la masa. Para fluidos incompresibles:</p>
+                <div style="text-align: center;"> 
+                    \( A_1 V_1 = A_2 V_2 \)
+                </div> 
+            </div>
+
+            <div style="flex: 1; min-width: 300px;">
+                <h3>Ecuación de Bernoulli.</h3>
+                <p style="text-align: justify;">Basada en la conservación de la energía para un fluido ideal:</p>
+                <div style="text-align: center;"> 
+                    \( \frac{v^2}{2} + \frac{p}{\rho} + gz = \text{const} \)
+                </div> 
+            </div>
+        </div>
+    </div>
+
+    <hr class="decorado">
+
+    <div class="descripcion">
+        <h3>Teorema de Torricelli</h3> 
+        <p style="text-align: justify;">Establece la velocidad de salida de un líquido por un orificio en un tanque abierto.</p>
+        <div style="text-align: center;"> 
+            \( V = \sqrt{2gh} \)
+        </div>  
+    </div>
+
+    <hr class="decorado">
+
+    <div class="seccion-ejemplos">
+        <h3>Ejercicios dinámicos de Bernoulli.</h3> 
+        
+        <div class="container">
+            <h1>Cálculo de Velocidad (Bernoulli)</h1>
+
+            <p><strong>Enunciado:</strong><br>
+            Determina la velocidad \(v_2\) en el segundo punto conociendo las condiciones iniciales y la diferencia de presión.</p>
+
+            <img src="Bernoulli/Bernoulli/bernoulli.PNG" alt="Diagrama de Bernoulli" class="imagen-ejercicio">
+
+            <label>Velocidad en el punto 1 (v₁):</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="v1" step="any" placeholder="Ej. 3">
+                <select id="unidad_v1" style="width: 120px;">
+                    <option value="m/s">m/s</option>
+                    <option value="ft/s">ft/s</option>
+                </select>
+            </div>
+
+            <label>Presión en el punto 1 (p₁):</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="p1" step="any" placeholder="Ej. 101325">
+                <select id="unidad_p1" style="width: 120px;">
+                    <option value="Pa">Pa</option>
+                    <option value="psi">psi</option>
+                </select>
+            </div>
+
+            <label>Presión en el punto 2 (p₂):</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="p2" step="any" placeholder="Ej. 100000">
+                <select id="unidad_p2" style="width: 120px;">
+                    <option value="Pa">Pa</option>
+                    <option value="psi">psi</option>
+                </select>
+            </div>
+
+            <label>Densidad del fluido (ρ):</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="densidad" step="any" placeholder="Ej. 1000">
+                <select id="unidad_densidad" style="width: 120px;">
+                    <option value="kg/m3">kg/m³</option>
+                    <option value="slug/ft3">slug/ft³</option>
+                </select>
+            </div>
+
+            <button onclick="calcularVelocidad()">Calcular Velocidad v₂</button>
+
+            <div id="resultado" class="resultado"></div>
+        </div>
+
+        <script>
+        function convertirPresion(p, unidad) {
+          return unidad === "psi" ? p * 6894.76 : p;
+        }
+
+        function convertirVelocidad(v, unidad) {
+          return unidad === "ft/s" ? v * 0.3048 : v;
+        }
+
+        function convertirDensidad(rho, unidad) {
+          return unidad === "slug/ft3" ? rho * 515.3788 : rho;
+        }
+
+        function calcularVelocidad() {
+          const v1 = parseFloat(document.getElementById("v1").value);
+          const p1 = parseFloat(document.getElementById("p1").value);
+          const p2 = parseFloat(document.getElementById("p2").value);
+          const rho = parseFloat(document.getElementById("densidad").value);
+
+          const uv1 = document.getElementById("unidad_v1").value;
+          const up1 = document.getElementById("unidad_p1").value;
+          const up2 = document.getElementById("unidad_p2").value;
+          const urho = document.getElementById("unidad_densidad").value;
+
+          if (isNaN(v1) || isNaN(p1) || isNaN(p2) || isNaN(rho)) {
+            document.getElementById("resultado").innerHTML = "<strong>⚠️ Por favor completa todos los campos correctamente.</strong>";
+            return;
+          }
+
+          const v1_SI = convertirVelocidad(v1, uv1);
+          const p1_SI = convertirPresion(p1, up1);
+          const p2_SI = convertirPresion(p2, up2);
+          const rho_SI = convertirDensidad(rho, urho);
+
+          const discriminante = (2 / rho_SI) * (p1_SI - p2_SI) + Math.pow(v1_SI, 2);
+
+          if (discriminante < 0) {
+            document.getElementById("resultado").innerHTML = "<strong>⚠️ Error: Los datos físicos ingresados no permiten una solución real.</strong>";
+            return;
+          }
+
+          const v2_SI = Math.sqrt(discriminante);
+          const v2_ft = v2_SI / 0.3048;
+
+          document.getElementById("resultado").innerHTML = `
+            <h3>Resultados:</h3>
+            <strong>Velocidad final (v₂):</strong><br>
+            - <b>${v2_SI.toFixed(3)}</b> m/s (SI)<br>
+            - <b>${v2_ft.toFixed(3)}</b> ft/s (Inglés)<br><br>
+
+            <h3>Fórmula aplicada:</h3>
+            \( v_2 = \sqrt{ \frac{2(p_1 - p_2)}{\rho} + v_1^2 } \)
+          `;
+          MathJax.typeset();
+        }
+        </script>
+    </div>
+
+    <hr class="decorado">
+     
+    <div class="seccion-ejemplos">
+        <h3>Ejercicio didáctico de Venturi o Torricelli.</h3> 
+         <iframe src="introduccion/MedidorVenturi.html" width="100%" height="1090" style="border: none; overflow: hidden; display: block; margin: auto;"></iframe>
+    </div>
+
+    <hr class="decorado">
+
+    <footer>
+        <p>🎓 2026 Curso de Mecánica de Fluidos</p>
+    </footer>
+</body>
+</html>

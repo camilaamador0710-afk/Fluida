@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuerza-hidrostatica</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="text/javascript" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+    <style>
+    body {
+      font-family: 'Cambria Math', serif;
+    }
+    .container {
+      max-width: 750px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #003366;
+    }
+    label {
+      font-weight: bold;
+      margin-top: 15px;
+      display: block;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 25px;
+      background-color: #20b2aa; /* Aquamarina verdoso */
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #008b8b; /* Aquamarina oscuro */
+    }
+    .resultado {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #e0ffff; /* Fondo aquamarina claro */
+      border-left: 6px solid #20b2aa; /* Borde aquamarina verdoso */
+      border-radius: 15px;
+    }
+    .imagen-ejercicio {
+      max-width: 50%;
+      height: auto;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+    <header>
+        <h1 class="sub1">Fuerzas Hidrostáticas</h1>
+    </header>
+
+    <div class="descripcion">
+        <h3>Fuerzas hidrostáticas en superficies planas sumergidas.</h3> 
+        <p style="text-align: justify;">Cuando una superficie plana está sumergida en un fluido en reposo, esta experimenta una fuerza debida a la presión del fluido. Dado que la presión aumenta con la profundidad, la distribución de presión sobre la superficie no es uniforme.</p>
+
+        <div style="text-align: center;"> 
+            \( F = \rho g h_c A \)
+        </div>
+
+        <div class="definition">
+            <p>Donde:</p>
+            <p>\(\rho\): Densidad del fluido.</p>
+            <p>\(h_c\): Profundidad del centroide de la superficie sumergida.</p>
+            <p>\(A\): Área total del cuerpo sumergido.</p>
+        </div>
+
+        <p style="text-align: justify;">El punto donde actúa la fuerza resultante se conoce como el centro de presión (\(h_p\)), el cual siempre se encuentra por debajo del centroide debido al incremento de presión con la profundidad.</p>
+        
+        <div style="text-align: center;"> 
+            \( h_p = h_c + \frac{I_{x,c}}{A h_c} \)
+        </div>
+    </div>
+    
+    <hr class="decorado">
+
+    <div class="descripcion">
+        <h3>Fuerzas hidrostáticas en superficies curvas sumergidas.</h3> 
+        <p style="text-align: justify;">En superficies curvas, la fuerza se descompone en una componente horizontal (\(F_H\)) y una vertical (\(F_V\)).</p>
+        
+        <div style="text-align: center;"> 
+            \( F_H = P_c \, A_V \) y \( F_v = V \, \gamma \)
+        </div> 
+
+        <p style="text-align: justify;">La fuerza resultante y su dirección se calculan como:</p>
+    
+        <div style="text-align: center;"> 
+            \( F_R = \sqrt{F_H^2 + F_V^2} \) \(\quad \theta = \tan^{-1}\left( \frac{F_V}{F_H} \right) \)
+        </div>
+    </div>
+    
+    <hr class="decorado">
+
+    <div class="seccion-ejemplos">
+        <h3>Ejercicios dinámicos</h3> 
+        <div class="container">
+            <h1>Fuerza Hidrostática sobre una Placa Sumergida</h1>
+
+            <p><strong>Enunciado:</strong><br>
+            Se tiene una placa rectangular vertical completamente sumergida. Determina la fuerza total ejercida por el fluido sobre la superficie de la placa según los datos ingresados.</p>
+
+            <img src="Fuerzahidrostactica/Fuerza hidrostactica/fuerzahidro.png" alt="Ilustración del ejercicio sobre la placa sumergida" class="imagen-ejercicio">
+
+            <label>Ancho de la placa (b):</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="ancho" step="any" placeholder="Ej. 2">
+                <select id="unidad_b" style="width: 150px;">
+                    <option value="m">m</option>
+                    <option value="ft">ft</option>
+                    <option value="in">in</option>
+                </select>
+            </div>
+
+            <label>Altura de la placa (L):</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="altura" step="any" placeholder="Ej. 3">
+                <select id="unidad_L" style="width: 150px;">
+                    <option value="m">m</option>
+                    <option value="ft">ft</option>
+                    <option value="in">in</option>
+                </select>
+            </div>
+
+            <label>Profundidad desde la superficie (h₀):</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="h0" step="any" placeholder="Ej. 1.2">
+                <select id="unidad_h0" style="width: 150px;">
+                    <option value="m">m</option>
+                    <option value="ft">ft</option>
+                    <option value="in">in</option>
+                </select>
+            </div>
+
+            <label>Densidad del fluido:</label>
+            <div style="display: flex; gap: 10px;">
+                <input type="number" id="densidad" step="any" placeholder="Ej. 1000">
+                <select id="unidad_densidad" style="width: 150px;">
+                    <option value="kgm3">kg/m³</option>
+                    <option value="slugft3">slug/ft³</option>
+                </select>
+            </div>
+
+            <button onclick="calcularFuerza()">Calcular Fuerza</button>
+
+            <div id="resultado" class="resultado"></div>
+        </div>
+
+        <script>
+        function convertirLongitud(valor, unidad) {
+          if (unidad === "ft") return valor / 3.281;
+          if (unidad === "in") return valor / 39.37;
+          return valor;
+        }
+
+        function convertirLongitudFT(valor, unidad) {
+          if (unidad === "m") return valor * 3.281;
+          if (unidad === "in") return valor / 12;
+          return valor;
+        }
+
+        function convertirDensidad(valor, unidad) {
+          return unidad === "slugft3" ? valor * 515.379 : valor;
+        }
+
+        function calcularFuerza() {
+          const b = parseFloat(document.getElementById("ancho").value);
+          const L = parseFloat(document.getElementById("altura").value);
+          const h0 = parseFloat(document.getElementById("h0").value);
+          const densidad = parseFloat(document.getElementById("densidad").value);
+
+          const ub = document.getElementById("unidad_b").value;
+          const uL = document.getElementById("unidad_L").value;
+          const uh0 = document.getElementById("unidad_h0").value;
+          const ud = document.getElementById("unidad_densidad").value;
+
+          if (isNaN(b) || isNaN(L) || isNaN(h0) || isNaN(densidad)) {
+            document.getElementById("resultado").innerHTML = "<strong>⚠️ Por favor completa todos los campos correctamente.</strong>";
+            return;
+          }
+
+          const b_m = convertirLongitud(b, ub);
+          const L_m = convertirLongitud(L, uL);
+          const h0_m = convertirLongitud(h0, uh0);
+          const rho_SI = convertirDensidad(densidad, ud);
+          const g_SI = 9.81;
+
+          const F_SI = 0.5 * rho_SI * g_SI * b_m * ((h0_m + L_m) ** 2 - h0_m ** 2);
+
+          const b_ft = convertirLongitudFT(b, ub);
+          const L_ft = convertirLongitudFT(L, uL);
+          const h0_ft = convertirLongitudFT(h0, uh0);
+          const rho_slug = ud === "slugft3" ? densidad : densidad / 515.379;
+          const g_ing = 32.174;
+
+          const F_ingles = 0.5 * rho_slug * g_ing * b_ft * ((h0_ft + L_ft) ** 2 - h0_ft ** 2);
+
+          document.getElementById("resultado").innerHTML = `
+            <h3>Resultados:</h3>
+            <strong>Fuerza total sobre la placa:</strong><br>
+            - <b>${F_SI.toLocaleString()}</b> N (SI)<br>
+            - <b>${F_ingles.toLocaleString()}</b> lbf (Inglés)<br><br>
+
+              <h3>Fórmula usada:</h3>
+
+    F = (1/2) × ρ × g × b × [(h₀ + L)² - h₀²]
+          `;
+          MathJax.typeset();
+        }
+        </script>
+    </div>
+    <br>
+
+    <footer>
+        <p>🎓 2026 Curso de Mecánica de Fluidos</p>
+    </footer>
+</body>
+</html>
